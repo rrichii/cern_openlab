@@ -1,0 +1,804 @@
+Starting full script at 2025-08-01_14-38-37
+=== Running for backend: cuda and process: gg_ttx ===
+Sleeping for 10s before running cuda with p: 1, for process: gg_ttx
+Starting running with p: 1, for process: gg_ttx  with cuda at 2025-08-01_14-38-48
+Now generating 1000 events with random seed 23 and granularity 1 using 1 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent
+generate 1000 events
+P1_gg_ttx
+sum of cpu time of last step: 3 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 3 seconds
+INFO: need to improve 2 channels 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 1, for process: gg_ttx with cuda at 2025-08-01_14-38-51
+Sleeping for 10s before running cuda with p: 2, for process: gg_ttx
+Starting running with p: 2, for process: gg_ttx  with cuda at 2025-08-01_14-39-01
+Now generating 1000 events with random seed 23 and granularity 1 using 2 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent
+generate 1000 events
+P1_gg_ttx
+sum of cpu time of last step: 3 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 3 seconds
+INFO: need to improve 2 channels 
+INFO: Gridpack event generation: 1 Idle, 1 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 2 Done [1 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 2, for process: gg_ttx with cuda at 2025-08-01_14-39-02
+Sleeping for 10s before running cuda with p: 4, for process: gg_ttx
+Starting running with p: 4, for process: gg_ttx  with cuda at 2025-08-01_14-39-13
+Now generating 1000 events with random seed 23 and granularity 1 using 4 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttx/madevent
+generate 1000 events
+P1_gg_ttx
+sum of cpu time of last step: 3 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 3 seconds
+INFO: need to improve 2 channels 
+INFO: Gridpack event generation: 1 Idle, 1 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 2 Done [1 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 4, for process: gg_ttx with cuda at 2025-08-01_14-39-14
+=== Running for backend: cuda and process: gg_ttxg ===
+Sleeping for 10s before running cuda with p: 1, for process: gg_ttxg
+Starting running with p: 1, for process: gg_ttxg  with cuda at 2025-08-01_14-39-25
+Now generating 1000 events with random seed 23 and granularity 1 using 1 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent
+generate 1000 events
+P1_gg_ttxg
+sum of cpu time of last step: 16 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 16 seconds
+INFO: need to improve 8 channels 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 1, for process: gg_ttxg with cuda at 2025-08-01_14-39-38
+Sleeping for 10s before running cuda with p: 2, for process: gg_ttxg
+Starting running with p: 2, for process: gg_ttxg  with cuda at 2025-08-01_14-39-48
+Now generating 1000 events with random seed 23 and granularity 1 using 2 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent
+generate 1000 events
+P1_gg_ttxg
+sum of cpu time of last step: 16 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 16 seconds
+INFO: need to improve 8 channels 
+INFO: Gridpack event generation: 6 Idle, 2 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 5 Idle, 2 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 4 Idle, 2 Running, 2 Done [1 seconds] 
+INFO: Gridpack event generation: 3 Idle, 2 Running, 3 Done [3 seconds] 
+INFO: Gridpack event generation: 2 Idle, 2 Running, 4 Done [3 seconds] 
+INFO: Gridpack event generation: 1 Idle, 2 Running, 5 Done [4 seconds] 
+INFO: Gridpack event generation: 0 Idle, 2 Running, 6 Done [4 seconds] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 7 Done [5 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 8 Done [5 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 2, for process: gg_ttxg with cuda at 2025-08-01_14-39-55
+Sleeping for 10s before running cuda with p: 4, for process: gg_ttxg
+Starting running with p: 4, for process: gg_ttxg  with cuda at 2025-08-01_14-40-05
+Now generating 1000 events with random seed 23 and granularity 1 using 4 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_gg_ttxg/madevent
+generate 1000 events
+P1_gg_ttxg
+sum of cpu time of last step: 16 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 16 seconds
+INFO: need to improve 8 channels 
+INFO: Gridpack event generation: 4 Idle, 4 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 3 Idle, 4 Running, 1 Done [2 seconds] 
+INFO: Gridpack event generation: 2 Idle, 4 Running, 2 Done [2 seconds] 
+INFO: Gridpack event generation: 1 Idle, 4 Running, 3 Done [2 seconds] 
+INFO: Gridpack event generation: 0 Idle, 4 Running, 4 Done [2 seconds] 
+INFO: Gridpack event generation: 0 Idle, 3 Running, 5 Done [3 seconds] 
+INFO: Gridpack event generation: 0 Idle, 2 Running, 6 Done [3 seconds] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 7 Done [3 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 8 Done [3 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 4, for process: gg_ttxg with cuda at 2025-08-01_14-40-10
+=== Running for backend: cuda and process: uux_e+e- ===
+Sleeping for 10s before running cuda with p: 1, for process: uux_e+e-
+Starting running with p: 1, for process: uux_e+e-  with cuda at 2025-08-01_14-40-21
+Now generating 1000 events with random seed 23 and granularity 1 using 1 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent
+generate 1000 events
+P1_uux_epem
+sum of cpu time of last step: 4 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 4 seconds
+INFO: need to improve 2 channels 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 1, for process: uux_e+e- with cuda at 2025-08-01_14-40-25
+Sleeping for 10s before running cuda with p: 2, for process: uux_e+e-
+Starting running with p: 2, for process: uux_e+e-  with cuda at 2025-08-01_14-40-35
+Now generating 1000 events with random seed 23 and granularity 1 using 2 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent
+generate 1000 events
+P1_uux_epem
+sum of cpu time of last step: 4 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 4 seconds
+INFO: need to improve 2 channels 
+INFO: Gridpack event generation: 1 Idle, 1 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 2 Done [1 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 2, for process: uux_e+e- with cuda at 2025-08-01_14-40-38
+Sleeping for 10s before running cuda with p: 4, for process: uux_e+e-
+Starting running with p: 4, for process: uux_e+e-  with cuda at 2025-08-01_14-40-48
+Now generating 1000 events with random seed 23 and granularity 1 using 4 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-/madevent
+generate 1000 events
+P1_uux_epem
+sum of cpu time of last step: 4 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 4 seconds
+INFO: need to improve 2 channels 
+INFO: Gridpack event generation: 1 Idle, 1 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 2 Done [1 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 4, for process: uux_e+e- with cuda at 2025-08-01_14-40-51
+=== Running for backend: cuda and process: uux_e+e-g ===
+Sleeping for 10s before running cuda with p: 1, for process: uux_e+e-g
+Starting running with p: 1, for process: uux_e+e-g  with cuda at 2025-08-01_14-41-02
+Now generating 1000 events with random seed 23 and granularity 1 using 1 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent
+generate 1000 events
+P1_uux_epemg
+sum of cpu time of last step: 11 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 11 seconds
+INFO: need to improve 4 channels 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 1, for process: uux_e+e-g with cuda at 2025-08-01_14-41-08
+Sleeping for 10s before running cuda with p: 2, for process: uux_e+e-g
+Starting running with p: 2, for process: uux_e+e-g  with cuda at 2025-08-01_14-41-18
+Now generating 1000 events with random seed 23 and granularity 1 using 2 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent
+generate 1000 events
+P1_uux_epemg
+sum of cpu time of last step: 11 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 11 seconds
+INFO: need to improve 4 channels 
+INFO: Gridpack event generation: 2 Idle, 2 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 1 Idle, 2 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 2 Running, 2 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 3 Done [2 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 4 Done [3 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 2, for process: uux_e+e-g with cuda at 2025-08-01_14-41-22
+Sleeping for 10s before running cuda with p: 4, for process: uux_e+e-g
+Starting running with p: 4, for process: uux_e+e-g  with cuda at 2025-08-01_14-41-32
+Now generating 1000 events with random seed 23 and granularity 1 using 4 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-g/madevent
+generate 1000 events
+P1_uux_epemg
+sum of cpu time of last step: 11 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 11 seconds
+INFO: need to improve 4 channels 
+INFO: Gridpack event generation: 1 Idle, 3 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 0 Idle, 3 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 2 Running, 2 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 3 Done [1 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 4 Done [2 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 4, for process: uux_e+e-g with cuda at 2025-08-01_14-41-35
+=== Running for backend: cuda and process: uux_e+e-gg ===
+Sleeping for 10s before running cuda with p: 1, for process: uux_e+e-gg
+Starting running with p: 1, for process: uux_e+e-gg  with cuda at 2025-08-01_14-41-46
+Now generating 1000 events with random seed 23 and granularity 1 using 1 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent
+generate 1000 events
+P1_uux_epemgg
+sum of cpu time of last step: 45 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 45 seconds
+INFO: need to improve 10 channels 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 1, for process: uux_e+e-gg with cuda at 2025-08-01_14-42-04
+Sleeping for 10s before running cuda with p: 2, for process: uux_e+e-gg
+Starting running with p: 2, for process: uux_e+e-gg  with cuda at 2025-08-01_14-42-14
+Now generating 1000 events with random seed 23 and granularity 1 using 2 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent
+generate 1000 events
+P1_uux_epemgg
+sum of cpu time of last step: 45 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 45 seconds
+INFO: need to improve 10 channels 
+INFO: Gridpack event generation: 8 Idle, 2 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 7 Idle, 2 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 6 Idle, 2 Running, 2 Done [2 seconds] 
+INFO: Gridpack event generation: 5 Idle, 2 Running, 3 Done [3 seconds] 
+INFO: Gridpack event generation: 4 Idle, 2 Running, 4 Done [3 seconds] 
+INFO: Gridpack event generation: 3 Idle, 2 Running, 5 Done [4 seconds] 
+INFO: Gridpack event generation: 2 Idle, 2 Running, 6 Done [4 seconds] 
+INFO: Gridpack event generation: 1 Idle, 2 Running, 7 Done [5 seconds] 
+INFO: Gridpack event generation: 0 Idle, 2 Running, 8 Done [6 seconds] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 9 Done [7 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 10 Done [7 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 2, for process: uux_e+e-gg with cuda at 2025-08-01_14-42-22
+Sleeping for 10s before running cuda with p: 4, for process: uux_e+e-gg
+Starting running with p: 4, for process: uux_e+e-gg  with cuda at 2025-08-01_14-42-32
+Now generating 1000 events with random seed 23 and granularity 1 using 4 processes
+************************************************************
+*                                                          *
+*                      W E L C O M E to                    *
+*             M A D G R A P H 5 _ a M C @ N L O            *
+*                      M A D E V E N T                     *
+*                                                          *
+*                 *                       *                *
+*                   *        * *        *                  *
+*                     * * * * 5 * * * *                    *
+*                   *        * *        *                  *
+*                 *                       *                *
+*                                                          *
+*         VERSION 3.6.3                                    *
+*                                                          *
+*    The MadGraph5_aMC@NLO Development Team - Find us at   *
+*    https://server06.fynu.ucl.ac.be/projects/madgraph     *
+*                                                          *
+*               Type 'help' for in-line help.              *
+*                                                          *
+************************************************************
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent/Cards/me5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/input/mg5_configuration.txt  
+INFO: load configuration from /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent/Cards/me5_configuration.txt  
+Using default text editor "vi". Set another one in ./input/mg5_configuration.txt
+No valid eps viewer found. Please set in ./input/mg5_configuration.txt
+No valid web browser found. Please set in ./input/mg5_configuration.txt
+WRITE GRIDCARD /auto/home/users/r/r/rrichi/MG5_aMC_v3_6_3/work_dr/gridpack_cuda_uux_e+e-gg/madevent
+generate 1000 events
+P1_uux_epemgg
+sum of cpu time of last step: 45 seconds
+Using random number seed offset = 23
+INFO: Generating 1000.0 unweighted events. 
+sum of cpu time of last step: 45 seconds
+INFO: need to improve 10 channels 
+INFO: Gridpack event generation: 6 Idle, 4 Running, 0 Done [0 second] 
+INFO: Gridpack event generation: 5 Idle, 4 Running, 1 Done [1 seconds] 
+INFO: Gridpack event generation: 4 Idle, 4 Running, 2 Done [2 seconds] 
+INFO: Gridpack event generation: 3 Idle, 4 Running, 3 Done [2 seconds] 
+INFO: Gridpack event generation: 2 Idle, 4 Running, 4 Done [2 seconds] 
+INFO: Gridpack event generation: 1 Idle, 4 Running, 5 Done [3 seconds] 
+INFO: Gridpack event generation: 0 Idle, 4 Running, 6 Done [3 seconds] 
+INFO: Gridpack event generation: 0 Idle, 3 Running, 7 Done [3 seconds] 
+INFO: Gridpack event generation: 0 Idle, 2 Running, 8 Done [3 seconds] 
+INFO: Gridpack event generation: 0 Idle, 1 Running, 9 Done [4 seconds] 
+INFO: Gridpack event generation: 0 Idle, 0 Running, 10 Done [5 seconds] 
+combine_events
+store_events
+  === Results Summary for run: GridRun_23 tag: tag_1 ===
+
+     Cross-section :   0 +- 0 pb
+     Nb of events :  1000
+ 
+INFO: No version of lhapdf. Can not run systematics computation 
+decay_events -from_cards
+DONE
+write ./events.lhe.gz
+Ending running with p: 4, for process: uux_e+e-gg with cuda at 2025-08-01_14-42-38
+Ending Full script at 2025-08-01_14-42-38
